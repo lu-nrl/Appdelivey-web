@@ -1,0 +1,675 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    
+    color: #000000;
+    background-color: #fff;
+}
+
+.contenedor {
+    width: 100%;
+}
+
+.header {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    padding: 5rem 0; 
+    gap: 2rem;
+}
+.headerc{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hlogo{
+    width: 300px;
+}
+
+.navlink {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: black;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.orformulario{
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+
+}
+.fcontenido{
+    width: 50%;
+    background-color: #e8505b;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+}
+.formu{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+.fheading {
+    font-size: 32px;
+    text-align: center;
+    color: white;
+}
+
+.fcampo {
+    margin-bottom: 1.5rem;
+}
+
+.flabel {
+    display: block;
+    margin: 1rem 0;
+    color: white;
+}
+
+.finput {
+    width: 85%;
+    padding: 1.5rem;
+    border: none;
+}
+.formulario{
+    display: flex;
+    justify-content: center;
+}
+
+.formularioboton{
+    width: 100%;
+    background-color: #455a64;
+    color: white;
+    border: none;
+    padding: 1.2rem 3rem; 
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.fimagen{
+    margin-top: 5rem;
+    width: 50%;
+}
+.pasos {
+    background-color: white;
+    text-align: center;
+    padding: 6.4rem 0 0 0;
+}
+.pcontenido{
+    background-color: #e8505b;
+    color: white;
+}
+
+.pasosheading {
+    margin-top: -1rem;
+    font-size: 36px;
+    margin-bottom: 2rem;
+}
+
+.pasoshdescripcion {
+    margin-top: 0;
+    display: block;
+    font-size: 18px;
+    color: white;
+}
+.pasoscontenedor{
+    display: flex;
+    justify-content: center;
+}
+.pasosimg{
+    width: 25%;
+}
+.pasosimg img{
+    max-width: 100%;
+}
+
+.testi{
+    width: 70%;
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+}
+.orden{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.testimoniales {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 6.4rem 0;
+    background-color: #fff;
+}
+
+.testimonialestitulo{
+    text-align: center;
+    font-size: 36px;
+}
+.ortestimonial{
+    width: 100%;
+    display: flex;
+    gap: 2rem;
+}
+.testimonial{
+        width: 70%;
+       
+    background-color: #455a64;
+    color: white;
+    border-radius: 20px;
+    padding: 2rem;
+    gap: 2rem;
+}
+.t2{
+    width: 40%;
+}
+.t3{
+    width: 50%;
+}
+.ort4{
+    width: 30%;
+    height: 100%;
+}
+.t4{
+    width: 100%;
+    height: 680px;
+}
+.sizeimg{
+    width: 30%;
+}
+.size2{
+    width: 100%;
+}
+.imgcirculo{
+    width: 40%;
+    max-width: 100%;
+    border-radius: 60%;
+}
+.tam{
+    width: 100%;
+}
+.sizeestrellas{
+    width: 100%;
+}
+.s2{
+    width: 70%;
+}
+.theader {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    margin-bottom: 1.6rem;
+}
+.orcomillas{
+    display: flex;
+}
+.orcomillas img{
+    width: 40px;
+    height: 30px;
+}
+.parr{
+    margin-top: 2rem;
+    font-size: 17px;
+}
+.parr1{
+    line-height: 1.5;
+}
+.favoritos {
+    width: 100%;
+    background-color: #eceeef;;
+    padding: 5rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.ftitulo{
+    text-align: center;
+    font-size: 36px;
+    color: #455a64;
+}
+
+.favorito {
+    width: 45%;
+    height: 300px;
+    background-color: white;
+    padding: 4rem;
+    border-radius: 8px;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 4.1rem -1.2rem #99a4a9;
+}
+
+.lensaladas{
+    width: 95px;
+    height: 85px;
+}
+.gtitulo{
+    margin: 1rem 0;
+    color: #e8505b;
+    font-size: 24px;
+}
+.par{
+    width: 280px;
+    font-size: 16px;
+    color:#455a64;
+    line-height: 1.5;
+}
+.fgcontenedor{
+    width: 80%;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+.repartidores{
+    width: 100%;
+    padding: 3.4rem 0;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.descargar{
+    width: 100%;
+    padding: 6.4rem 0;
+    background-color:#eceeef;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.rtitulo{
+    text-align: center;
+    color: #455a64;
+    font-size: 36px;
+}
+.rimagen{
+    width: 497px;
+    height: 331px;
+}
+.sizeparr{
+    width: 40%;
+    line-height: 1.2;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #455a64;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.mas{
+    color: white;
+    background-color: #e8505b;
+    font-size: 20px;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 700;
+    border: none;
+}
+.mas2{
+    width: 200px;
+    color: white;
+    background-color: #e8505b;
+    font-size: 17px;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 700;
+    border: none;
+}
+.rgrid{
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.appimg{
+    width: 250px;
+    height: 537px;
+}
+.descargaapp{
+    color: #455a64;
+    font-size: 32px;
+    margin-bottom: 0;
+}
+.parrapp{
+    font-size: 20px;
+}
+.ortext{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.orapps{
+    width:100%;
+    display: flex;
+    gap: 1rem;
+justify-content: center;
+}
+.orapps img{
+    width: 45%;
+}
+.ordescarga{
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+}
+.dgrid {
+    width: 80%; 
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.footer {
+    width: 100%;
+    background-color: #455a64;
+    color: white;
+    padding: 2rem 0;
+    font-size: 9px;
+    display: flex;
+    justify-content: center;
+}
+.nosotros{
+    width: 30%;
+display: flex;
+flex-direction: column;
+gap: 2rem;
+}
+.navfooter{
+    width: 30%;
+display: flex;
+flex-direction: column;
+gap: 2rem;
+}
+.contacto{
+    width: 30%;
+   display: flex;
+   flex-direction: column;
+gap: 2rem;
+}
+.titulo{
+    font-size: 32px;
+    color: white;
+}
+.parrfooter{
+    width: 100%;
+    font-size: 20px;
+    line-height: 1.8;
+}
+.footernav{
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+    line-height: 1.8;
+}
+.footernav a{
+    text-decoration: none;
+    color: white;
+}
+
+.fgrid {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.fcopyright{
+    background-color: #e8505b;
+    margin: 0;
+    color:white;
+    text-align: center;
+    padding: 20px;
+    font-size: 25px;
+}
+@media (max-width:992px){
+    .header{
+        flex-direction: column;
+        align-items: center;
+    }
+    .headerc{
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .navegacion{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+   
+  .t4{
+    height: 793px;
+  }
+   
+    .parr{
+        width: 80%;
+        font-size: 15px;
+    }
+   
+   
+    .favoritos{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .favorito{
+        width: 95%;
+        height: 30%;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    .appimg{
+        width: 30%;
+        height: 55%;
+    }
+
+    .par{
+        width:200px ;
+    }
+    .rimagen{
+        width: 40%;
+        height: 270px;
+    }
+    .sizeparr{
+        width: 50%;
+    }
+    .parrfooter{
+        width: 100%;
+    }
+    .fgrid{
+        gap: 0;
+    }
+    .navfooter{
+        margin-right: auto;
+    }
+}
+@media (max-width:555px){
+     .header{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+    .headerc{
+        width: 100%;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .navegacion{
+        width: 100%;
+    }
+    .fheading{
+        margin-bottom: 1rem;
+    }
+    .mas1{
+        width: 95%;
+    }
+    .formulario{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .orformulario{
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .fcontenido{
+        width: 95%;
+    }
+    .formularioboton{
+        width: 95%;
+    }
+    .pasoscontenedor{
+        flex-direction: column;
+        align-items: center;
+    }
+    .pasosimg{
+        width: 100%;
+    }
+    .pasosimg img{
+        width: 70%;
+    }
+    .testimoniales{
+        justify-content: center;
+    }
+    .testi{
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+    }
+    .orden{
+        width: 100%;
+        display: flex;
+    }
+    .ortestimonial{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+    .testimonial{
+        width: 82%;
+    }
+    .ort4{
+        width: 96%;
+        display: flex;
+        justify-content: center;
+    }
+    .t4{
+        width: 85%;
+        height: 250px;
+    }
+    .sizeimg{
+        width: 100px;
+    }
+    .fgcontenedor{
+        flex-direction: column;
+        align-items: center;
+    }
+    .favorito{
+        width: 95%;
+        height: 30%;
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+    .lensaladas{
+        width: 35%;
+        height: 75%;
+    }
+    .repartidores{
+        width: 100%;
+    }
+    .par{
+        width: 80%;
+    }
+    .orfav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .rimagen{
+        width: 90%;
+        height: 60%;
+    }
+    .rgrid{
+        flex-direction: column;
+        align-items: center;
+    }
+    .sizeparr{
+        width: 90%;
+    }
+    .ordescarga{
+        align-items: center;
+    }
+    .descargaapp{
+        width: 105%;
+    }
+    .orapps{
+        width: 200%;
+    }
+    .parrapp{
+        width: 110%;
+    }
+    .appimg{
+        width: 55%;
+        height: 55%;
+    }
+    .mas2{
+        width: 100%;
+    }
+    .dgrid{
+        flex-direction: column-reverse;
+    }
+    .fgrid{
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    }
+    .navfooter{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .nosotros{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .parrfooter{
+        width: 100%;
+    }
+    .contacto{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
